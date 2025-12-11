@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855863975702",
+    "project_id": "baitap8-98678",
+    "storage_bucket": "baitap8-98678.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855863975702:android:2b235797eee12349b73a37",
+        "android_client_info": {
+          "package_name": "vn.iotstar.bt8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPskbEZrSwt_-LoQc7EdTI_9G9AEqbshQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
